@@ -1,0 +1,23 @@
+/* Custom styles for this deck. slidesmith only adds or removes the blocks marked
+   "slidesmith:" (Setup tab) and leaves everything else as it is. */
+
+/* reveal.js themes are sized for a 960×700 canvas; this deck uses 1920×1080. */
+:root {
+  --r-main-font-size: 64px;
+}
+
+/* Template placeholders that were never filled stay invisible in the presentation. */
+[data-placeholder]:empty {
+  display: none;
+}
+
+/* slidesmith: slide number (Setup → Number style) */
+.reveal .slide-number {
+  background: none;
+  color: var(--r-main-color, inherit);
+  font-family: var(--r-main-font, inherit);
+  font-size: 20px;
+  right: 24px;
+  bottom: 16px;
+}
+/* end slidesmith: slide number */
